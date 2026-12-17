@@ -38,7 +38,7 @@ Worked on lossless KV cache compression and resource modeling for large language
 ## Publications
 
 **Calibrating Policy Covers for Nash Equilibrium Learning**  
-**Chenhao Zhou** (first author)  
+**[Chenhao Zhou](https://openreview.net/profile?id=~Chenhao_Zhou2)**, [Chufan Chen](https://openreview.net/profile?id=~Chufan_Chen1), [Chao Zhang](https://openreview.net/profile?id=~Chao_Zhang19), [Hanbin Zhao](https://openreview.net/profile?id=~Hanbin_Zhao1), [Hui Qian](https://openreview.net/profile?id=~Hui_Qian1)  
 *ICLR, 2027 (accepted).*  
 [OpenReview](https://openreview.net/forum?id=l4MAf7JUTf) · [PDF](https://openreview.net/pdf?id=l4MAf7JUTf)
 
