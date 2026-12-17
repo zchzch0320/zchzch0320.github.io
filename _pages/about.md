@@ -15,6 +15,7 @@ Before joining Zhejiang University in 2022, I completed my undergraduate studies
 
 ## News
 
+- **[Dec. 2026]** Our paper on [calibrating policy covers for Nash equilibrium learning](https://openreview.net/forum?id=l4MAf7JUTf) was accepted to **ICLR 2027**.
 - **[Sep. 2026]** Our paper on [primal-dual representation learning for low-rank constrained MDPs](https://arxiv.org/abs/2610.30756) was accepted to **NeurIPS 2026**.
 - **[Sep. 2026]** Our paper on [online robust zero-sum Markov games with function approximation](https://arxiv.org/abs/2610.26286) was accepted to **NeurIPS 2026**.
 - **[Sep. 2024]** Our paper on [spectral dynamic embedding for continuous-state zero-sum Markov games](https://proceedings.neurips.cc/paper_files/paper/2024/hash/7ed89d8e0b346994b064ba804443689e-Abstract-Conference.html) was accepted to **NeurIPS 2024**.
@@ -35,6 +36,13 @@ Awarded **Outstanding Intern**.
 Worked on lossless KV cache compression and resource modeling for large language model inference, with a focus on memory capacity, bandwidth, and data placement across heterogeneous memory and storage tiers.
 
 ## Publications
+
+**Calibrating Policy Covers for Nash Equilibrium Learning**  
+**Chenhao Zhou** (first author)  
+*ICLR, 2027 (accepted).*  
+[OpenReview](https://openreview.net/forum?id=l4MAf7JUTf) · [PDF](https://openreview.net/pdf?id=l4MAf7JUTf)
+
+We use linear programming to choose how often to sample each policy in a cover, improving the sample efficiency of Nash equilibrium learning in zero-sum Block Markov games without identifying the latent-state decoder.
 
 **Primal-Dual Representation Learning for Low-Rank Constrained MDPs**  
 **Chenhao Zhou**, Chao Zhang, Wensong Bai, Hanbin Zhao, Hui Qian  
