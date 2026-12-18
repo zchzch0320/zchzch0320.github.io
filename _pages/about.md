@@ -16,8 +16,8 @@ Before joining Zhejiang University in 2022, I completed my undergraduate studies
 ## News
 
 - **[Dec. 2026]** Our paper on [calibrating policy covers for Nash equilibrium learning](https://openreview.net/forum?id=l4MAf7JUTf) was accepted to **ICLR 2027**.
-- **[Sep. 2026]** Our paper on [primal-dual representation learning for low-rank constrained MDPs](https://arxiv.org/abs/2610.30756) was accepted to **NeurIPS 2026**.
-- **[Sep. 2026]** Our paper on [online robust zero-sum Markov games with function approximation](https://arxiv.org/abs/2610.26286) was accepted to **NeurIPS 2026**.
+- **[Sep. 2026]** Our paper on [primal-dual representation learning for low-rank constrained MDPs](https://neurips.cc/virtual/2026/loc/sydney/poster/151600) was accepted to **NeurIPS 2026**.
+- **[Sep. 2026]** Our paper on [online robust zero-sum Markov games with function approximation](https://neurips.cc/virtual/2026/loc/sydney/poster/153979) was accepted to **NeurIPS 2026**.
 - **[Sep. 2024]** Our paper on [spectral dynamic embedding for continuous-state zero-sum Markov games](https://proceedings.neurips.cc/paper_files/paper/2024/hash/7ed89d8e0b346994b064ba804443689e-Abstract-Conference.html) was accepted to **NeurIPS 2024**.
 
 ## Education
@@ -46,15 +46,15 @@ We use linear programming to choose how often to sample each policy in a cover, 
 
 **Primal-Dual Representation Learning for Low-Rank Constrained MDPs**  
 **Chenhao Zhou**, Chao Zhang, Wensong Bai, Hanbin Zhao, Hui Qian  
-*NeurIPS, 2026 (accepted).*  
-[arXiv](https://arxiv.org/abs/2610.30756) · [PDF](https://arxiv.org/pdf/2610.30756)
+*Advances in Neural Information Processing Systems (NeurIPS), 2026.*  
+[Paper](https://neurips.cc/virtual/2026/loc/sydney/poster/151600) · [PDF](https://arxiv.org/pdf/2610.30756)
 
 Primal-dual representation learning for low-rank constrained MDPs with unknown transition features, combining exploration and representation learning with regret and constraint-violation guarantees.
 
 **Toward Online Robust Zero-Sum Markov Games with Function Approximation**  
 **Chenhao Zhou**, Jiyu Wei  
-*NeurIPS, 2026 (accepted).*  
-[arXiv](https://arxiv.org/abs/2610.26286) · [PDF](https://arxiv.org/pdf/2610.26286)
+*Advances in Neural Information Processing Systems (NeurIPS), 2026.*  
+[Paper](https://neurips.cc/virtual/2026/loc/sydney/poster/153979) · [PDF](https://arxiv.org/pdf/2610.26286)
 
 Online learning in robust zero-sum Markov games using function approximation, with an optimistic dual robust Bellman framework and regret analysis.
 
